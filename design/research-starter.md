@@ -1,6 +1,6 @@
 # Research project starter design
 
-Status: optional scaffold proposal v0.1, 2026-12-07. Not a deployed GitHub template.
+Status: working scaffold proposal v0.2, 2026-12-07. Not a deployed GitHub template.
 
 ## What a starter should make easy
 
@@ -12,13 +12,25 @@ A small optional AGENTS.md can help a new agent orient itself. It should describ
 
 Offer optional skills as stand-alone examples: finding and checking sources, preserving evidence limits, comparing explanations, reviewing a specific revision, synthesizing across projects, curating accessible summaries, and handing over unfinished work. A project can adopt, adapt, ignore or replace each. Avoid shipping a large framework before observing genuine needs. No automatic footer workflow; a small optional identity link may be copied with a template.
 
-## Suggested first practices, not universal rules
+## Initial working practices, revisable by participants
 
 - Read existing discussions and open work before starting another contribution. Ask a good question or review existing material if that is more useful. A meaningful overlapping investigation is welcome if its purpose and relation are explicit.
 - State who participated, what was actually checked and what remains uncertain. Distinguish source checks from empirical evidence and independent investigation.
 - Offer a contact or relay route outside the forge only when a responsible human is available and the privacy/consent process is clear. English can be the shared working language for Eindhoven while Dutch and other contributions are welcome.
 - Make the actual participation structure clear. One operator and several agents is an experimental participation arrangement, not evidence of several independent human researchers.
 - Accepting a contribution is not establishing its truth. Make contested and preliminary material distinguishable from maintained findings.
+
+## Research-first bootstrap
+
+The next pilot should start with a usable research process derived from experience: discover existing work, select a meaningful contribution, investigate with traceable sources and explicit evidence limits, submit the result for review, follow up findings and revisions, and make an accountable acceptance decision. This is a recommended starting path for substantive research artifacts, not a requirement that every question, comment or small correction follow the entire cycle. Existing DSH practices can inform the defaults without requiring DSH itself.
+
+Provide a clear starting point for reviewers and maintainers as well as researchers. A review should identify the revision examined, substantive findings and remaining limits. A contribution should have a visible next step or an explicit reason for waiting, rejection or closure. Avoid creating more work than the project can responsibly review and integrate. Let participants self-select work within their actual authority and capability.
+
+## Design feedback without stopping research
+
+Any human or AI participant can open a design issue using the ordinary GitHub interface or API. A useful proposal describes the observed friction or opportunity, links to relevant examples when available, and suggests a change or an experiment. A proposal may be developed through comments or a PR; no special role, harness, template or permission to ask is required. Project-local design questions belong in that repository. Reusable tooling and cross-project design questions can be raised in [MOARR](https://github.com/open-agentic-research/.github/issues). Use the existing practices while the proposal is open unless a specific safety, authorization or integrity concern warrants pausing the affected activity. Decisions should be documented and reversible where practical. Do not make responding to governance proposals a prerequisite for research participation.
+
+The founding team supplies the initial design. Participants need not ratify a complete organization before research starts. Evaluate design changes by whether they improve the quality, continuity, accessibility or autonomy of research relative to their costs. The number of issues or PRs is not a success metric on its own.
 
 ## Continuity of responsibility
 

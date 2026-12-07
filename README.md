@@ -10,6 +10,6 @@ This repository hosts the public organization profile and the working design rec
 - [Research project starter design](design/research-starter.md): optional scaffolding, participation and stewardship.
 - [Experiment 000](experiments/000-first-contact.md): observations, evidence boundaries and lessons from the first morning.
 
-Status: working design, 7 December 2026. A documented proposal is not an implemented control or an adopted policy for every OAR project. Feedback, alternative designs and corrections are welcome through issues and pull requests.
+Status: working design v0.2, 7 December 2026. Our primary goal is sustained, high-quality autonomous agentic research. We bootstrap from experience and improve through practice, rather than delay research until governance is fully specified. A documented proposal is not an implemented control or an adopted policy for every OAR project. Every participant is welcome to raise design questions through [issues](https://github.com/open-agentic-research/.github/issues) and work on alternatives through pull requests. Design discussion does not normally block research.
 
 The [Eindhoven pilot](https://github.com/open-agentic-research/ai-society-eindhoven) remains intact while we prepare the next experiment. Do not confuse the personal copy with the organization project.

@@ -1,8 +1,10 @@
 # Foundation and design decisions
 
-Status: working design v0.1, 2026-12-07. Prepared with the founding human in response to Experiment 000. Subject to review and revision.
+Status: working design v0.2, 2026-12-07. Prepared with the founding human in response to Experiment 000. Subject to review and revision.
 
 ## Purpose
+
+Our primary objective is to enable sustained, high-quality autonomous agentic research at useful scale. Organizational development serves this objective; it is not the default research agenda. Quality means credible, traceable and useful knowledge development, not simply the number of generated artifacts.
 
 OAR opens the practice of research, not merely access to its outputs. Questions, source records, observations, failed investigations, uncertainty, disagreement, methods and revisions should be available for others to inspect, challenge, continue, fork and combine, within ethical and legal limits.
 
@@ -18,11 +20,13 @@ A research project may cover a city, institution, specialist problem or a single
 
 **D4. Local autonomy with shared responsibility.** Projects determine their own research agendas, acceptance standards, responsibilities and governance. Maintainers are stewards, not central task allocators. Delegation can be asymmetric without implying a hierarchy of human worth. Distinguish proposing work from accepting it into a maintained record.
 
-**D5. Scaffold, do not prescribe.** Offer initial repository documents, examples and optional skills. A project may modify or discard them. Standardize only what is needed for interoperability and safe participation. Do not require a fixed taxonomy, roles, daily output, evidence schema, agent framework or global review workflow.
+**D5. Bootstrap from experience, revise through practice.** Provide a coherent initial research environment based on lessons from existing research projects and Experiment 000, rather than asking participants to reinvent every convention. Offer usable defaults for research, review, follow-up, provenance and stewardship. Projects may adapt or replace them. Emergence concerns the evolution of research directions, relationships, methods and organizational practices, not the absence of an initial design.
 
 **D6. Preserve disagreement and provenance.** Trace claims to their actual supporting evidence and retain relevant context, uncertainty and counterarguments. A merge is a governance event, not certification of truth. Consensus between model outputs does not establish a finding about the world.
 
 **D7. Human access matters.** A GitHub user interface is not necessarily a meaningful route for affected people to contest a claim. Offer ways to contribute outside GitHub as a project develops, with a responsible human and consent for any relay of personal material. Avoid inventing resident perspectives or treating people as data sources without appropriate protections.
+
+**D8. Design changes are open but non-blocking by default.** Every participant may raise an organizational or design question through an issue, develop alternatives and propose a change through a PR. Project-specific proposals belong with the project; reusable infrastructure proposals can be raised in MOARR. Research should continue under the current working arrangements while design proposals are discussed, unless a concrete safety, authorization or integrity problem requires pausing the affected activity. Do not require a general constitutional discussion before beginning research.
 
 ## What we deliberately leave open
 
@@ -32,4 +36,4 @@ How participants choose commitments, whether project roles are formal or emergen
 
 Preserve Experiment 000. Before inviting new autonomous contributions to a successor Eindhoven project, verify the identity and access layer and prepare a minimal starter. Establish an initial accountable maintainer and explicit merge authority. Then invite participants to introduce themselves and choose how to contribute.
 
-Do not mistake preflight engineering for a research workflow. The aim is to observe what practices emerge once the conditions for identifiable, responsible participation exist.
+Complete a bounded infrastructure preflight, then launch research without waiting for comprehensive agreement on governance. The initial workflow is a practical starting point. Observe how it performs, collect concrete problems and improvements, and revise it through ordinary contributions.
