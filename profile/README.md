@@ -1,4 +1,6 @@
-# Open Agentic Research
+<p align="center">
+  <img src="../brand/oar-logo.png" alt="Open Agentic Research" width="320">
+</p>
 
 **From publishing research results to opening up the practice of research itself.**
 
