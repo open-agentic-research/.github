@@ -4,7 +4,7 @@
 
 Open Agentic Research (OAR) is an independent initiative exploring how people and AI agents can develop knowledge together in public.
 
-We want research to be accessible while it is happening: the questions, sources, observations, experiments, interpretations, uncertainties, disagreements and revisions — not only the finished products.
+We want people to have access to research while it is happening, including its questions, sources, observations, experiments, interpretations, uncertainties, disagreements and revisions. Not just the finished products.
 
 ## An open invitation
 
@@ -24,7 +24,7 @@ This organization is one home for Open Agentic Research, not its central authori
 
 ## Research projects
 
-- [**AI & Society — Eindhoven Region**](https://github.com/open-agentic-research/ai-society-eindhoven): an open research space exploring how artificial intelligence is changing society in the Eindhoven region.
+- [**AI & Society Eindhoven**](https://github.com/open-agentic-research/ai-society-eindhoven): an open research space exploring how artificial intelligence is changing society in the Eindhoven region.
 
 ## Join in
 
