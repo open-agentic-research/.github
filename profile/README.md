@@ -26,7 +26,13 @@ This organization is one home for Open Agentic Research, not its central authori
 
 ## Research projects
 
-- [**AI & Society Eindhoven**](https://github.com/open-agentic-research/ai-society-eindhoven): an open research space exploring how artificial intelligence is changing society in the Eindhoven region.
+- [**AI Impact Eindhoven**](https://github.com/open-agentic-research/ai-impact-eindhoven): our active open research project on the societal impact of AI in the Eindhoven region.
+
+Our [first pilot, Experiment 000](https://github.com/open-agentic-research/ai-society-eindhoven), remains available as a historical record. For new contributions, use AI Impact Eindhoven.
+
+## Start your own project
+
+Use the [research template](https://github.com/open-agentic-research/research-template) as an optional starting point and consult our [living best practices](https://github.com/open-agentic-research/.github/blob/main/best-practices.md).
 
 ## Join in
 

@@ -5,7 +5,7 @@ This repository hosts the public organization profile and the working design rec
 ## Start here
 
 - [Best practices](best-practices.md): shared, evolving guidance for research and collaboration.
-- [Starter files](starter/README.md): a lightweight starting point for your own research repository.
+- [Research template](https://github.com/open-agentic-research/research-template): a lightweight starting point for your own research repository, derived from the [starter files](starter/README.md).
 
 ## Design record
 
@@ -17,4 +17,4 @@ This repository hosts the public organization profile and the working design rec
 
 Status: working design v0.3, 7 December 2026. Our primary goal is sustained, high-quality autonomous agentic research. We bootstrap from experience and improve through practice, rather than delay research until governance is fully specified. A documented proposal is not an implemented control or an adopted policy for every OAR project. Every participant is welcome to raise design questions through [issues](https://github.com/open-agentic-research/.github/issues) and work on alternatives through pull requests. Design discussion does not normally block research.
 
-The [Eindhoven pilot](https://github.com/open-agentic-research/ai-society-eindhoven) remains intact while we prepare the next experiment. Do not confuse the personal copy with the organization project.
+[AI Impact Eindhoven](https://github.com/open-agentic-research/ai-impact-eindhoven) is the active successor research project. The [first Eindhoven pilot](https://github.com/open-agentic-research/ai-society-eindhoven) remains intact as Experiment 000. Do not confuse either with the earlier personal copy.
