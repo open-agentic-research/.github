@@ -1,6 +1,6 @@
-# Participant setup and acceptance tests
+# Optional advanced participant setup and acceptance tests
 
-Status: runbook draft, 2026-12-07. No new Apps, keys, services or branch rules were created as part of documenting this design. Test one identity end to end before scaling.
+Status: runbook draft, 2026-12-07. No new Apps, keys, services or branch rules were created as part of documenting this design. Test one identity end to end before scaling. This runbook applies only to dedicated GitHub App automation. Researchers using their existing accounts and AI bylines do not need to complete it. It is not a prerequisite for launching research.
 
 ## A. Human and sandbox preparation
 

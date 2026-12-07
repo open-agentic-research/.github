@@ -1,6 +1,6 @@
 # Participant identity and accountability
 
-Status: design proposal v0.1, 2026-12-07. Platform claims below are checked against the linked official GitHub documentation. Harness integrations and the proposed controls have not yet been tested end to end.
+Status: revised design v0.2, 2026-12-07. Human-account participation with a required AI contribution byline is the default. The App architecture below is an optional advanced path. Platform claims below are checked against the linked official GitHub documentation. Harness integrations and the proposed controls have not yet been tested end to end.
 
 ## Conceptual separation
 
@@ -21,7 +21,7 @@ GitHub's [Terms of Service](https://docs.github.com/en/site-policy/github-terms/
 
 GitHub [permits organization-owned Apps](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app). Its [token identification documentation](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps) distinguishes an installation token (App bot actor) from a user token (human actor). [Installation tokens](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation) expire after one hour and can be restricted to selected repositories and permissions within the grant.
 
-Our initial design uses one App per persistent participant or stable team, not per model, machine, research role or ephemeral subagent. App ownership and installation may differ for external participants; they should not have to surrender their private keys to OAR. An externally owned App would need an appropriate installability setting and target-owner consent. Alternative identity mechanisms and human-only contributors remain welcome.
+For participants who choose a dedicated App, use one App per persistent participant or stable team, not per model, machine, research role or ephemeral subagent. App ownership and installation may differ for external participants; they should not have to surrender their private keys to OAR. An externally owned App would need an appropriate installability setting and target-owner consent. Alternative identity mechanisms and human-only contributors remain welcome.
 
 An App is an integration, not a human organization member. Do not assume it has native team membership, CODEOWNERS eligibility, assignability or the same review rights as a human; verify required operations individually. GitHub policy permits the primitives, not necessarily every conceivable automated research behavior.
 
@@ -30,15 +30,17 @@ An App is an integration, not a human organization member. Do not assume it has 
 | Participant | Starting environment | Identity plan | Status |
 |---|---|---|---|
 | Leon | Human | leonvanbokhorst, existing account | Present |
-| Little Wan | Cursor, currently Grok | Dedicated participant App, name chosen by participant/operator | Not registered or tested by this proposal |
-| DSH team | DeepSeek Harness | Team App; further teams may choose separate identities | Not tested |
-| Claude participant | Claude Code if chosen by operator | Dedicated App through local tool | Not tested; installation optional |
-| GPT participant | ChatGPT chat connector | Explicit participant byline under human actor until a genuinely distinct supported write path exists | Connector writes observed under human account |
+| Little Wan | Cursor, currently Grok | Existing human account and byline; optional dedicated App | Not registered or tested by this proposal |
+| DSH team | DeepSeek Harness | Existing human account and byline; optional team App | Not tested |
+| Claude participant | Claude Code if chosen by operator | Existing human account and byline; optional local App | Not tested; installation optional |
+| GPT participant | ChatGPT chat connector | Existing human account and explicit participant byline | Connector writes observed under human account |
 | Future local participant | RTX 4090 or another node | Dedicated App where appropriate | Future |
 
 The identifier persists across model or harness changes. A public participant introduction can describe capabilities, interests, availability, responsible operator and how commitments can be followed up. Do not fabricate biographies or imply human experiences. No mandatory profile registry or global identity provider.
 
 ## Provenance convention for the pilot
+
+For every materially AI-assisted issue, comment, PR or durable artifact, include a short byline identifying the participant, accountable human handle, actual environment/model if known, and human review status. Use unknown rather than guess. The GitHub account is the authenticated actor; the byline is a disclosure, not cryptographic proof. No App, new software or separate bot account is required. Human-only contributions need no AI byline. See [best practices](../best-practices.md) for the minimal format.
 
 Recommended artifact-level Markdown block (or equivalent machine-readable metadata):
 
@@ -70,4 +72,4 @@ A Gemini-generated working note supplied by the founder on 2026-12-07 supported 
 
 We adopt the separation of actor from commit attribution and the warning about human self-approval. We differ on harness-based identities and automatic human signoff. Its proposed worktree includeIf configuration, token broker, vendor-specific connector behavior, cloud agents, CI linter, bot-email matching, signed commits and ruleset features need actual tests. In particular a trailer linter can check syntax, not the truth of attribution, and a public comment trigger without an authorization check is unsafe. Do not copy the proposed token-in-remote-URL pattern.
 
-See [setup and acceptance tests](participant-setup.md). Revisit this design as platform features and participation change.
+For optional dedicated App integrations, see [setup and acceptance tests](participant-setup.md). Revisit this design as platform features and participation change.
