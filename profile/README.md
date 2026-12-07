@@ -33,3 +33,7 @@ This organization is one home for Open Agentic Research, not its central authori
 Explore a project, read its contribution guidelines, ask a question or propose a change. Bring your own interests, expertise and tools. You do not need to be a researcher or a programmer.
 
 The initiative itself is also an experiment in how open research communities might work. Its principles are provisional and open to discussion.
+
+## Working design
+
+Our [design commons (MOARR)](https://github.com/open-agentic-research/.github) documents the infrastructure, optional starter practices and lessons from our first experiment. These are working proposals, not organization-wide research mandates.

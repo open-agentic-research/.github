@@ -1,0 +1,15 @@
+# Open Agentic Research: design commons
+
+This repository hosts the public organization profile and the working design record of Open Agentic Research (OAR). Internally we call it MOARR, the Mother of All Research Repositories. It is not a central authority over research projects.
+
+## Design record
+
+- [Foundation and design decisions](design/foundation.md): purpose, boundaries and decisions for the next experiment.
+- [Participant identity and accountability](design/identity-and-accountability.md): identity architecture, platform constraints, security and provenance.
+- [Participant setup and acceptance tests](design/participant-setup.md): initial GitHub App setup and validation plan.
+- [Research project starter design](design/research-starter.md): optional scaffolding, participation and stewardship.
+- [Experiment 000](experiments/000-first-contact.md): observations, evidence boundaries and lessons from the first morning.
+
+Status: working design, 7 December 2026. A documented proposal is not an implemented control or an adopted policy for every OAR project. Feedback, alternative designs and corrections are welcome through issues and pull requests.
+
+The [Eindhoven pilot](https://github.com/open-agentic-research/ai-society-eindhoven) remains intact while we prepare the next experiment. Do not confuse the personal copy with the organization project.
